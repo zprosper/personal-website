@@ -1,19 +1,43 @@
+/* ==================================
+   ZACH | DESIGN SYSTEM
+   Executive + Technology
+================================== */
+
+:root {
+    --bg-primary: #0b1118;
+    --bg-secondary: #151e28;
+    --glass-bg: rgba(255, 255, 255, 0.04);
+    --glass-border: rgba(255, 255, 255, 0.12);
+
+    --text-primary: #f4f6f8;
+    --text-secondary: #aebbc7;
+
+    --accent: #65c6ba;
+    --accent-hover: #8de0d5;
+
+    --border: #263544;
+
+    --radius: 14px;
+}
 /* General website appearance */
 body {
-    margin: 0;
-    padding: 0;
-    background-color: #101820;
-    color: #f5f5f5;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 60px 40px;
+
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(101, 198, 186, 0.08),
+            transparent 35%
+        ),
+        var(--bg-primary);
+
+    color: var(--text-primary);
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
-/* Main content */
-body {
-    max-width: 1100px;
-    margin: auto;
-    padding: 60px 40px;
-}
 
 /* Main heading */
 h1 {
@@ -42,17 +66,25 @@ ul {
 }
 
 li {
-    background-color: #1c2933;
-    padding: 20px;
-    margin-bottom: 12px;
-    border-radius: 10px;
-    border: 1px solid #30414d;
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+
+    padding: 24px;
+    margin-bottom: 14px;
+
+    border-radius: var(--radius);
+    border: 1px solid var(--glass-border);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease;
 }
 
-/* Hover effect */
 li:hover {
-    background-color: #263b49;
-    transition: 0.3s;
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(101, 198, 186, 0.35);
+    transform: translateY(-3px);
 }
 /* Navigation bar */
 .navbar {
@@ -224,4 +256,102 @@ html {
     li {
         padding: 16px;
     }
+}
+/* ==================================
+   PROJECT PORTFOLIO
+================================== */
+
+.projects-section {
+    padding: 80px 0;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-description {
+    max-width: 650px;
+    margin-bottom: 40px;
+    color: var(--text-secondary);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+
+    padding: 32px;
+
+    backdrop-filter: blur(14px);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(101, 198, 186, 0.4);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin: 20px 0 15px;
+}
+
+.project-card p {
+    font-size: 16px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.project-status {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #8898a6;
+}
+
+.project-status.active {
+    color: var(--accent);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.project-tags span {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: rgba(101, 198, 186, 0.08);
+    border: 1px solid rgba(101, 198, 186, 0.15);
+    color: var(--accent);
+}
+
+/* Mobile project layout */
+@media (max-width: 768px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 24px;
+    }
+
 }
