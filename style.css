@@ -567,3 +567,170 @@ section {
         scroll-margin-top: 160px;
     }
 }
+/* ==================================
+   PROFESSIONAL IMPACT
+================================== */
+
+.impact-section {
+    padding: 90px 0 70px;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.impact-card {
+    padding: 35px 28px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(101, 198, 186, 0.07),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+
+    backdrop-filter: blur(14px);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.impact-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(101, 198, 186, 0.4);
+}
+
+.impact-number {
+    display: block;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}
+
+.impact-card h3 {
+    font-size: 18px;
+    margin: 22px 0 12px;
+    color: var(--text-primary);
+}
+
+.impact-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* ==================================
+   REPRESENTATIVE PROJECTS
+================================== */
+
+.representative-projects {
+    padding: 70px 0;
+}
+
+.representative-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.representative-card {
+    padding: 30px;
+
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.representative-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(101, 198, 186, 0.4);
+}
+
+.representative-category {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--accent);
+}
+
+.representative-card h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.representative-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.representative-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.representative-list li {
+    background: none;
+    border: none;
+    border-radius: 0;
+    padding: 8px 0;
+    margin: 0;
+
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.5;
+
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.representative-list li:hover {
+    background: none;
+    border-color: var(--glass-border);
+    transform: none;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+
+    .impact-grid,
+    .representative-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .impact-grid,
+    .representative-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-card,
+    .representative-card {
+        padding: 24px;
+    }
+
+    .impact-section,
+    .representative-projects {
+        padding: 50px 0;
+    }
+
+}
