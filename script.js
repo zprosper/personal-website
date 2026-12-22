@@ -87,3 +87,27 @@ window.addEventListener(
 );
 
 updateNavbar();
+/* ==================================
+   EXPANDABLE CONTACT FORM
+================================== */
+
+const contactExpandable = document.getElementById("contactExpandable");
+const contactToggle = document.getElementById("contactToggle");
+const contactFormPanel = document.getElementById("contactFormPanel");
+
+if (contactExpandable && contactToggle && contactFormPanel) {
+
+    contactToggle.addEventListener("click", () => {
+
+        const isOpen = contactExpandable.classList.toggle("open");
+
+        contactToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
+
+        contactFormPanel.inert = !isOpen;
+
+    });
+
+}
