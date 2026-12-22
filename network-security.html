@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Network Security Monitor | Zachary Sokol</title>
+
+    <meta
+        name="description"
+        content="Development roadmap for a personal Windows network security monitoring and firewall management application."
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="project-page">
+
+    <!-- PROJECT NAVIGATION -->
+
+    <nav class="project-navbar" aria-label="Project navigation">
+
+        <a href="index.html" class="project-brand">
+            ZACHARY SOKOL
+        </a>
+
+        <a href="index.html#projects" class="project-back">
+            ← Back to Portfolio
+        </a>
+
+    </nav>
+
+    <main>
+
+        <!-- PROJECT HERO -->
+
+        <section class="project-detail-hero">
+
+            <p class="section-label">
+                PERSONAL SOFTWARE DEVELOPMENT
+            </p>
+
+            <span class="project-detail-status">
+                PLANNED PROJECT
+            </span>
+
+            <h1>Personal Network<br>Security Monitor.</h1>
+
+            <p class="project-detail-intro">
+                Designing a Windows-based application that provides
+                visibility into the network connections established
+                by my computer, regardless of the network to which
+                it is connected.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Windows</span>
+                <span>Networking</span>
+                <span>Cybersecurity</span>
+                <span>Firewall Management</span>
+            </div>
+
+        </section>
+
+        <!-- PROJECT OVERVIEW -->
+
+        <section class="project-detail-section">
+
+            <p class="section-label">01 / OVERVIEW</p>
+
+            <h2>Understanding Network Activity</h2>
+
+            <p>
+                Modern computers communicate continuously with
+                applications, websites, operating-system services,
+                and external infrastructure.
+            </p>
+
+            <p>
+                This project explores how to make those connections
+                more transparent through a locally operated
+                monitoring application.
+            </p>
+
+            <p>
+                The goal is to understand which applications
+                communicate over the network, where connections
+                are established, and how existing Windows security
+                controls can be used to manage network access.
+            </p>
+
+        </section>
+
+        <!-- CORE CAPABILITIES -->
+
+        <section class="project-detail-section">
+
+            <p class="section-label">02 / PLANNED CAPABILITIES</p>
+
+            <h2>Core Functionality</h2>
+
+            <div class="project-feature-grid">
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">01</span>
+
+                    <h3>Connection Monitoring</h3>
+
+                    <p>
+                        Display active network connections,
+                        including local and remote addresses,
+                        ports, protocols, and connection states.
+                    </p>
+
+                </article>
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">02</span>
+
+                    <h3>Application Visibility</h3>
+
+                    <p>
+                        Associate network connections with
+                        running processes to better understand
+                        which applications communicate externally.
+                    </p>
+
+                </article>
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">03</span>
+
+                    <h3>Activity History</h3>
+
+                    <p>
+                        Maintain a local record of observed
+                        connections for reviewing activity
+                        and identifying recurring patterns.
+                    </p>
+
+                </article>
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">04</span>
+
+                    <h3>Firewall Management</h3>
+
+                    <p>
+                        Explore integration with Windows Firewall
+                        to review rules and eventually manage
+                        selected application-level restrictions.
+                    </p>
+
+                </article>
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">05</span>
+
+                    <h3>Security Alerts</h3>
+
+                    <p>
+                        Investigate notifications for newly
+                        observed destinations, unexpected
+                        connections, and unusual activity.
+                    </p>
+
+                </article>
+
+                <article class="project-feature-card">
+
+                    <span class="feature-number">06</span>
+
+                    <h3>Local Dashboard</h3>
+
+                    <p>
+                        Develop a clean interface for reviewing
+                        connection information, security events,
+                        and monitoring status.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ARCHITECTURE -->
+
+        <section class="project-detail-section">
+
+            <p class="section-label">03 / TECHNICAL APPROACH</p>
+
+            <h2>Proposed Architecture</h2>
+
+            <div class="project-architecture">
+
+                <div class="architecture-item">
+                    <span>Programming Language</span>
+                    <strong>Python</strong>
+                </div>
+
+                <div class="architecture-item">
+                    <span>Operating System</span>
+                    <strong>Windows</strong>
+                </div>
+
+                <div class="architecture-item">
+                    <span>Network Information</span>
+                    <strong>Windows Networking APIs</strong>
+                </div>
+
+                <div class="architecture-item">
+                    <span>Data Storage</span>
+                    <strong>SQLite</strong>
+                </div>
+
+                <div class="architecture-item">
+                    <span>Interface</span>
+                    <strong>Local Dashboard</strong>
+                </div>
+
+                <div class="architecture-item">
+                    <span>Firewall Integration</span>
+                    <strong>Windows Defender Firewall</strong>
+                </div>
+
+            </div>
+
+            <p class="project-detail-note">
+                This architecture is preliminary and may evolve
+                as development progresses.
+            </p>
+
+        </section>
+
+        <!-- ROADMAP -->
+
+        <section class="project-detail-section">
+
+            <p class="section-label">04 / DEVELOPMENT ROADMAP</p>
+
+            <h2>Development Milestones</h2>
+
+            <div class="project-roadmap">
+
+                <article class="roadmap-item">
+                    <span class="roadmap-phase">PHASE 01</span>
+                    <h3>Network Fundamentals</h3>
+                    <p>
+                        Learn how Windows manages network connections,
+                        processes, ports, and firewall rules.
+                    </p>
+                </article>
+
+                <article class="roadmap-item">
+                    <span class="roadmap-phase">PHASE 02</span>
+                    <h3>Connection Monitor</h3>
+                    <p>
+                        Build a read-only Python application
+                        that displays active network connections.
+                    </p>
+                </article>
+
+                <article class="roadmap-item">
+                    <span class="roadmap-phase">PHASE 03</span>
+                    <h3>Logging & Analysis</h3>
+                    <p>
+                        Introduce local storage, connection history,
+                        filtering, and basic activity analysis.
+                    </p>
+                </article>
+
+                <article class="roadmap-item">
+                    <span class="roadmap-phase">PHASE 04</span>
+                    <h3>Security Dashboard</h3>
+                    <p>
+                        Develop a graphical interface for monitoring
+                        network activity and reviewing observations.
+                    </p>
+                </article>
+
+                <article class="roadmap-item">
+                    <span class="roadmap-phase">PHASE 05</span>
+                    <h3>Firewall Integration</h3>
+                    <p>
+                        Explore controlled firewall management
+                        with safeguards against accidental
+                        network disconnection.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- SECURITY -->
+
+        <section class="project-detail-section">
+
+            <p class="section-label">05 / DESIGN PRINCIPLES</p>
+
+            <h2>Security by Design</h2>
+
+            <p>
+                The application will be developed with an emphasis
+                on transparency, local control, and minimizing
+                unnecessary access to sensitive information.
+            </p>
+
+            <ul class="security-principles">
+                <li>Read-only monitoring during initial development.</li>
+                <li>Local storage of collected network information.</li>
+                <li>No unnecessary collection of communication contents.</li>
+                <li>Explicit confirmation before modifying firewall rules.</li>
+                <li>Clear methods for restoring previous firewall settings.</li>
+                <li>Compatibility with existing Windows security protections.</li>
+            </ul>
+
+            <p class="project-detail-note">
+                Connection monitoring does not automatically provide
+                visibility into every network packet or the contents
+                of encrypted communications.
+            </p>
+
+        </section>
+
+        <!-- CLOSING -->
+
+        <section class="project-detail-closing">
+
+            <p class="section-label">PROJECT STATUS</p>
+
+            <h2>Development Coming Soon.</h2>
+
+            <p>
+                This page will document the project's development,
+                technical decisions, milestones, and lessons learned.
+            </p>
+
+            <a href="index.html#projects" class="btn-primary">
+                Return to Portfolio
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Zachary | Built with curiosity and purpose.</p>
+    </footer>
+
+</body>
+</html>
